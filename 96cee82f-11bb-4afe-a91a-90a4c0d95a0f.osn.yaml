@@ -1,0 +1,17 @@
+id: 96cee82f-11bb-4afe-a91a-90a4c0d95a0f.osn
+title: Addition and Subtraction Calculator
+owner: Ram
+output_spec: Web calculator for addition and subtraction with numeric input.
+success_evidences:
+  - evidence_id: ev.direct.screen_shot.1
+    kind: SCREEN-SHOT
+    direct: true
+    inspection_prompt: >-
+      The calculator display after entering 5, selecting addition, entering 3, and clicking equals,
+      showing the result 8.
+graph:
+  parent_osn_ids: []
+  child_osn_ids: []
+  standard_ancestor_osn_ids: []
+schema_version: osn/0.4
+file_name: 96cee82f-11bb-4afe-a91a-90a4c0d95a0f.osn
