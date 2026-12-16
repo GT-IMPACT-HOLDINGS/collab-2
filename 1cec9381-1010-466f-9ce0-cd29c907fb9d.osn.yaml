@@ -1,0 +1,19 @@
+id: 1cec9381-1010-466f-9ce0-cd29c907fb9d.osn
+title: Ball Bouncing Arcade Game
+owner: Ram
+output_spec: >-
+  An interactive arcade game with a bouncing ball, player-controlled paddle, collision physics,
+  score tracking, and clear win/loss feedback.
+success_evidences:
+  - evidence_id: ev.direct.screen_shot.1
+    kind: SCREEN-SHOT
+    direct: true
+    inspection_prompt: >-
+      The game canvas after the player moves the paddle and the ball bounces, showing the ball in
+      motion, paddle position, and current score displayed.
+graph:
+  parent_osn_ids: []
+  child_osn_ids: []
+  standard_ancestor_osn_ids: []
+schema_version: osn/0.4
+file_name: 1cec9381-1010-466f-9ce0-cd29c907fb9d.osn
