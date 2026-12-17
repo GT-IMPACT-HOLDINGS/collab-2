@@ -1,4 +1,4 @@
-schema_version: osn/0.3
+schema_version: osn/0.4
 id: 6239bfcc-fc88-4583-a92c-4e297bd3a7e7.osn
 file_name: 6239bfcc-fc88-4583-a92c-4e297bd3a7e7.osn
 title: Hello World
@@ -8,8 +8,8 @@ graph:
   child_osn_ids: []
   standard_ancestor_osn_ids: []
 output_spec: >-
-  a "hello world" page, in tile colors, which ask for the name of the user, and then print, "Hello"
-  followed by the name of the user which it got :)
+  a "hello world" page, in yellow colors, which ask for the name of the user, and then print,
+  "Hello" followed by the name of the user which it got :)
 success_evidences:
   - evidence_id: ev.direct.screen_shot.1
     kind: SCREEN-SHOT
