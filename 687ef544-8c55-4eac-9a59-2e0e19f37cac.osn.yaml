@@ -1,0 +1,22 @@
+id: 687ef544-8c55-4eac-9a59-2e0e19f37cac.osn
+title: Tegria Portal Single-Page Application
+owner: Ram
+output_spec: >-
+  A single HTML file containing embedded JavaScript and CSS that serves as Tegria's portal. When
+  accessed via the Tegria.ai URL, the application loads immediately in the browser without external
+  dependencies. The interface presents a functional gateway to Tegria, with responsive design and
+  clear navigation. All code—markup, logic, and styling—resides in one self-contained file, enabling
+  direct deployment and fast loading.
+success_evidences:
+  - evidence_id: ev.direct.screen_shot.1
+    kind: SCREEN-SHOT
+    direct: true
+    inspection_prompt: >-
+      The delivered page loaded in a browser at the Tegria.ai URL, showing the portal interface with
+      visible navigation elements and Tegria branding or entry points.
+graph:
+  parent_osn_ids: []
+  child_osn_ids: []
+  standard_ancestor_osn_ids: []
+schema_version: osn/0.4
+file_name: 687ef544-8c55-4eac-9a59-2e0e19f37cac.osn
