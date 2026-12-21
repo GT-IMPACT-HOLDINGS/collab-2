@@ -5,8 +5,7 @@ output_spec: >-
   A single HTML file containing embedded JavaScript and CSS that serves as Tegria's portal. When
   accessed via the Tegria.ai URL, the application loads immediately in the browser without external
   dependencies. The interface presents a functional gateway to Tegria, with responsive design and
-  clear navigation. All code—markup, logic, and styling—resides in one self-contained file, enabling
-  direct deployment and fast loading.
+  clear navigation. All code—markup, logic, and styling—resides in one self-contained file.
 success_evidences:
   - evidence_id: ev.direct.screen_shot.1
     kind: SCREEN-SHOT
