@@ -61,6 +61,15 @@
         "child_osn_ids": [],
         "standard_ancestor_osn_ids": []
       }
+    },
+    {
+      "id": "b1ced0aa-5b4c-4fa4-be6f-2c6f9e530fc7.osn",
+      "path": "b1ced0aa-5b4c-4fa4-be6f-2c6f9e530fc7.osn.yaml",
+      "graph": {
+        "parent_osn_ids": [],
+        "child_osn_ids": [],
+        "standard_ancestor_osn_ids": []
+      }
     }
   ]
 }

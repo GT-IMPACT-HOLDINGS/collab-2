@@ -1,0 +1,21 @@
+id: b1ced0aa-5b4c-4fa4-be6f-2c6f9e530fc7.osn
+title: Tegria Portal Futuristic Color Scheme
+owner: Ram
+output_spec: >-
+  The Tegria portal interface uses black and neon blue colors throughout all UI
+  elements—backgrounds, text, buttons, and accents—implemented via CSS styling. The color palette
+  creates a cohesive, futuristic visual aesthetic that conveys modernity and high-tech
+  sophistication to users.
+success_evidences:
+  - evidence_id: ev.direct.screen_shot.1
+    kind: SCREEN-SHOT
+    direct: true
+    inspection_prompt: >-
+      The delivered Tegria portal interface displaying black backgrounds with neon blue accents on
+      buttons, text, borders, and UI elements, demonstrating the futuristic color scheme
+graph:
+  parent_osn_ids: []
+  child_osn_ids: []
+  standard_ancestor_osn_ids: []
+schema_version: osn/0.4
+file_name: b1ced0aa-5b4c-4fa4-be6f-2c6f9e530fc7.osn
